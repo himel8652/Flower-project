@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Petal Atelier | Immersive Flower Stories</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Work+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="flowers.css" />
+  </head>
+  <body>
+    <!-- this is the stat of header -->
+    <header class="site-header">
+      <div class="brand">Petal Atelier</div>
+      <nav class="nav">
+        +.
+        <a href="cgallery">Gallery</a>
+        <a href="#care">Care Tips</a>
+        <a href="#stories">Stories</a>
+        <a href="#visit" class="cta">Visit Us</a>
+      </nav>
+    </header>
+    <!-- header is finished -->
+    <!-- the main is start -->
+
+    <main>
+      <section class="hero" id="hero">
+        <figure class="hero-media">
+          <img
+            src="https://cdn.pixabay.com/photo/2017/08/03/17/03/tulips-2577359_1280.jpg"
+            alt="Vibrant pink tulips in bloom"
+            loading="lazy"
+          />
+        </figure>
+        <div class="hero-copy">
+          <p class="eyebrow">Botanical experiences • Since 1996</p>
+          <h1>Where every bloom tells a story.</h1>
+          <p>
+            Immerse yourself in curated floral journeys, from sunrise dahlias to
+            nocturnal orchids. Discover seasonal arrangements, learn mindful
+            care rituals, and bring living art into your space.
+          </p>
+          <div class="hero-cta">
+            <a href="#gallery" class="button primary">Explore Collections</a>
+            <a href="#stories" class="button ghost">View Stories</a>
+          </div>
+          <dl class="hero-stats">
+            <div>
+              <dt>250+</dt>
+              <dd>Rare species nurtured onsite</dd>
+            </div>
+            <div>
+              <dt>18</dt>
+              <dd>Seasonal ateliers per year</dd>
+            </div>
+            <div>
+              <dt>94%</dt>
+              <dd>Guests report improved wellbeing</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section gallery" id="gallery">
+        <div class="section-heading">
+          <h2>Living gallery</h2>
+          <p>
+            Tap into immersive vignettes designed by resident florists. Click an
+            image to open the lightbox with its inspiration notes.
+          </p>
+        </div>
+        <div class="gallery-grid" role="list">
+          <article
+            class="gallery-card"
+            role="listitem"
+            data-title="Dewdrop Reverie"
+            data-description="A pre-dawn study of cosmos petals holding morning dew, captured moments before sunrise."
+            data-img="https://cdn.pixabay.com/photo/2022/08/03/06/47/flower-7361976_1280.jpg"
+          >
+            <img
+              src="https://cdn.pixabay.com/photo/2022/08/03/06/47/flower-7361976_640.jpg"
+              alt="Soft pink cosmos flower with morning dew"
+              loading="lazy"
+            />
+            <div class="card-overlay">
+              <h3>Dewdrop Reverie</h3>
+              <span>Cosmos • Dawn aura</span>
+            </div>
+          </article>
+
+          <article
+            class="gallery-card"
+            role="listitem"
+            data-title="Mirror in Bloom"
+            data-description="Violet petals cradling liquid reflections — a meditation on balance and light."
+            data-img="https://cdn.pixabay.com/photo/2018/03/26/18/51/droplets-3263600_1280.jpg"
+          >
+            <img
+              src="https://cdn.pixabay.com/photo/2018/03/26/18/51/droplets-3263600_640.jpg"
+              alt="Macro flower petal with dew droplets reflecting petals"
+              loading="lazy"
+            />
+            <div class="card-overlay">
+              <h3>Mirror in Bloom</h3>
+              <span>Viola • Reflective stillness</span>
+            </div>
+          </article>
+
+          <article
+            class="gallery-card"
+            role="listitem"
+            data-title="Solar Chorus"
+            data-description="Sun-drenched helianthus gathered from regenerative plots overlooking the coast."
+            data-img="https://cdn.pixabay.com/photo/2013/03/16/00/56/flower-94187_1280.jpg"
+          >
+            <img
+              src="https://cdn.pixabay.com/photo/2013/03/16/00/56/flower-94187_640.jpg"
+              alt="Golden sunflower head in macro view"
+              loading="lazy"
+            />
+            <div class="card-overlay">
+              <h3>Solar Chorus</h3>
+              <span>Sunflower • Golden resonance</span>
+            </div>
+          </article>
+
+          <article
+            class="gallery-card"
+            role="listitem"
+            data-title="Aurora Bloom"
+            data-description="An electric blend of orange and teal petals symbolising renewal after rainstorms."
+            data-img="https://cdn.pixabay.com/photo/2020/05/19/09/21/flower-5189902_1280.jpg"
+          >
+            <img
+              src="https://cdn.pixabay.com/photo/2020/05/19/09/21/flower-5189902_640.jpg"
+              alt="Close-up of orange and blue flower with water drops"
+              loading="lazy"
+            />
+            <div class="card-overlay">
+              <h3>Aurora Bloom</h3>
+              <span>Gerbera • Electric calm</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section care" id="care">
+        <div class="section-heading">
+          <h2>Mindful care rituals</h2>
+          <p>
+            Sustain the vibrancy of your arrangements with studio-approved
+            rituals designed for modern living.
+          </p>
+        </div>
+        <div class="care-grid">
+          <article class="care-card">
+            <h3>Hydration cadence</h3>
+            <p>
+              Refresh water every 48 hours using room-temperature, filtered
+              water. Add two drops of floral tonic to balance mineral content.
+            </p>
+            <ul>
+              <li>Trim stems diagonally by 1 cm weekly</li>
+              <li>Remove submerged foliage</li>
+              <li>Mist high-humidity blooms during dry spells</li>
+            </ul>
+          </article>
+          <article class="care-card">
+            <h3>Light choreography</h3>
+            <p>
+              Alternate between bright, indirect light and soft shade to mimic
+              natural rhythms and prevent colour fade.
+            </p>
+            <ul>
+              <li>Rotate arrangements every morning</li>
+              <li>Diffuse afternoon light with sheer drapes</li>
+              <li>Protect rare species from cold drafts</li>
+            </ul>
+          </article>
+          <article class="care-card">
+            <h3>Soil and scent</h3>
+            <p>
+              Pair bouquets with herbaceous companions—rosemary, mint, and
+              eucalyptus—to amplify aromatherapy benefits indoors.
+            </p>
+            <ul>
+              <li>Use breathable ceramic vessels</li>
+              <li>Layer moss to lock in moisture</li>
+              <li>Refresh aromatics fortnightly</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section stories" id="stories">
+        <div class="section-heading">
+          <h2>Floral narratives</h2>
+          <p>
+            Explore conversations with horticulturists, artists, and mindful
+            hosts who translate petals into living poetry.
+          </p>
+        </div>
+        <div class="stories-grid">
+          <article class="story-card">
+            <figure>
+              <img
+                src="https://cdn.pixabay.com/photo/2023/09/20/06/10/blossoms-8263945_640.jpg"
+                alt="Soft pink blossoms in warm light"
+                loading="lazy"
+              />
+            </figure>
+            <div class="story-content">
+              <h3>Echoes of Kyoto</h3>
+              <p>
+                Ikebana artist Hana Mitsui shares her riverbank meditations and
+                the wabi-sabi philosophy guiding her twilight arrangements.
+              </p>
+              <a href="#" class="text-link">Read the story</a>
+            </div>
+          </article>
+          <article class="story-card">
+            <figure>
+              <img
+                src="https://cdn.pixabay.com/photo/2023/10/16/08/30/autumn-8318691_640.png"
+                alt="Golden chrysanthemum captured in autumn"
+                loading="lazy"
+              />
+            </figure>
+            <div class="story-content">
+              <h3>Chrysanthemum rites</h3>
+              <p>
+                Botanical historian Malik Dae traces the journey of the
+                chrysanthemum from imperial festivals to contemporary wellness
+                salons.
+              </p>
+              <a href="#" class="text-link">Listen to the podcast</a>
+            </div>
+          </article>
+          <article class="story-card">
+            <figure>
+              <img
+                src="https://cdn.pixabay.com/photo/2013/03/16/00/56/flower-94187_640.jpg"
+                alt="Close-up sunflower glowing in sunlight"
+                loading="lazy"
+              />
+            </figure>
+            <div class="story-content">
+              <h3>Sunlit resilience</h3>
+              <p>
+                Regenerative farmer Noor Patel reveals how sunflowers rebuild
+                soil ecosystems while powering solar arrays on her hillside
+                farm.
+              </p>
+              <a href="#" class="text-link">Join the field tour</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section visit" id="visit">
+        <div class="visit-card">
+          <div class="visit-copy">
+            <h2>Visit the greenhouse</h2>
+            <p>
+              Guided sessions run daily at 10:00, 14:00, and 18:30. Small-group
+              appointments include a sensory tasting of herbal infusions paired
+              with signature bouquets.
+            </p>
+            <div class="visit-meta">
+              <div>
+                <span class="label">Location</span>
+                <p>425 Bloomfield Lane, Portland</p>
+              </div>
+              <div>
+                <span class="label">Hotline</span>
+                <p>+1 (503) 555-0194</p>
+              </div>
+              <div>
+                <span class="label">Newsletter</span>
+                <form class="newsletter" action="#" method="post">
+                  <label class="sr-only" for="newsletter-email">Email</label>
+                  <input
+                    type="email"
+                    id="newsletter-email"
+                    name="email"
+                    placeholder="you@example.com"
+                    required
+                  />
+                  <button type="submit">Notify me</button>
+                </form>
+              </div>
+            </div>
+          </div>
+          <figure class="visit-media">
+            <img
+              src="https://cdn.pixabay.com/photo/2022/08/03/06/47/flower-7361976_1280.jpg"
+              alt="Greenhouse interior with flowers"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </section>
+    </main>
+    <!-- the main has been ended -->
+    <!-- footer is on -->
+
+    <footer class="site-footer">
+      <p>© 2025 Petal Atelier. Crafted with conscious botanicals.</p>
+      <div class="social">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Pinterest">Pinterest</a>
+        <a href="#" aria-label="Spotify">Spotify</a>
+      </div>
+    </footer>
+    <!-- footer is end -->
+
+    <div class="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="lightbox-content">
+        <button class="lightbox-close" aria-label="Close lightbox">×</button>
+        <figure>
+          <img src="" alt="" />
+          <figcaption>
+            <h3></h3>
+            <p></p>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="lightbox-backdrop"></div>
+    </div>
+
+    <script src="flowers.js" defer></script>
+  </body>
+</html>
